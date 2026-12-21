@@ -6,32 +6,32 @@ class Pause < Formula
   # Prebuilt kegs from the release. Pouring one skips Homebrew's
   # build-from-source checks, so no Command Line Tools are needed.
   bottle do
-    root_url "https://github.com/LoremLabs/homebrew-pausing/releases/download/v0.3.2"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "10c7e727830a10ead4a44e578aa7d1056993a40bbc90df17460e5c0a5a8ba82d"
-    sha256 cellar: :any_skip_relocation, big_sur:       "97c7034cc58c8207d097d1a80df9b35f2f964afcea22415249669c654343367d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "e53b8b9977fe37edc92c8eb812f4876e8042d9f6bded0d848573374d1a439a9c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "f79b536d113d912307e84ddabad58e1530fbe6b8983810d2bf9581f255b88dd0"
+    root_url "https://github.com/LoremLabs/homebrew-pausing/releases/download/v0.3.3"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "378b4ae188414140c64b4f76958b423b82c4918f64a055dfeb037a6c0dbc4ef1"
+    sha256 cellar: :any_skip_relocation, big_sur:       "99b49b6d935208fe51a1d8b51e92fc693e3ccbeab2b6f3d2c1da18c1d7d700b0"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "1c78efa4b407f6f8b486ee824f3ced427e661dc045b114899d5458b944df9802"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "9759ce4d193b2625536859e956ec274d1863c8dc18414c3a0ea9cb44e70582ee"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/LoremLabs/homebrew-pausing/releases/download/v0.3.2/pause_0.3.2_darwin_arm64.tar.gz"
-      sha256 "a99cd84d19a1ca4ea378d7ee49516bce31dfca8280a3f385e241681cf2cf8e78"
+      url "https://github.com/LoremLabs/homebrew-pausing/releases/download/v0.3.3/pause_0.3.3_darwin_arm64.tar.gz"
+      sha256 "b3f8550a7757e616c05e88ce75242f83be61b05c8b3d161fb4727fb19f4c93b6"
     end
     on_intel do
-      url "https://github.com/LoremLabs/homebrew-pausing/releases/download/v0.3.2/pause_0.3.2_darwin_amd64.tar.gz"
-      sha256 "f0fc7af05f6adb1ac7e7f0cd88bb5f2108a160762d566f36b80c32ba8db704ef"
+      url "https://github.com/LoremLabs/homebrew-pausing/releases/download/v0.3.3/pause_0.3.3_darwin_amd64.tar.gz"
+      sha256 "89bc58a92bd8204865e1939aa8d025b1af0b0c65bed94169d5af78d365eaf905"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/LoremLabs/homebrew-pausing/releases/download/v0.3.2/pause_0.3.2_linux_arm64.tar.gz"
-      sha256 "b0fa93a8ff527f295d8ccf2c60cd36299d151cafd952edabc92a51b496b363d5"
+      url "https://github.com/LoremLabs/homebrew-pausing/releases/download/v0.3.3/pause_0.3.3_linux_arm64.tar.gz"
+      sha256 "77a5002e41657248dbe4ade26dc227f6c34279666e421e355d286225954a1a79"
     end
     on_intel do
-      url "https://github.com/LoremLabs/homebrew-pausing/releases/download/v0.3.2/pause_0.3.2_linux_amd64.tar.gz"
-      sha256 "7006b8c37565960f23026fb85d0d5a75faf3cea94d38cde4164a9c71a97787e1"
+      url "https://github.com/LoremLabs/homebrew-pausing/releases/download/v0.3.3/pause_0.3.3_linux_amd64.tar.gz"
+      sha256 "c1d0daa49dbedc822357150e521ef4522d73e00d2181f7368831722194c37158"
     end
   end
 
